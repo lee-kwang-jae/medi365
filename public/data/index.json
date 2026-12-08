@@ -3,14 +3,14 @@
   "kinds": {
     "pharmacy": {
       "cells": 669,
-      "count": 25162,
-      "lastAdded": 25162,
+      "count": 25160,
+      "lastAdded": 25160,
       "region": "전국"
     },
     "hospital": {
       "cells": 940,
-      "count": 74134,
-      "lastAdded": 74134,
+      "count": 74130,
+      "lastAdded": 74130,
       "region": "전국"
     }
   },
@@ -1629,8 +1629,8 @@
       "385_1284"
     ]
   },
-  "generatedAt": "2026-12-06T20:00:20.159Z",
+  "generatedAt": "2026-12-08T04:03:21.133Z",
   "complete": true,
   "regions": [],
-  "pediatric": 14138
+  "pediatric": 14135
 }
