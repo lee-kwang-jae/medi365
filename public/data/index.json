@@ -9,8 +9,8 @@
     },
     "hospital": {
       "cells": 940,
-      "count": 74122,
-      "lastAdded": 74122,
+      "count": 74127,
+      "lastAdded": 74127,
       "region": "전국"
     }
   },
@@ -1629,8 +1629,8 @@
       "385_1284"
     ]
   },
-  "generatedAt": "2026-12-21T14:31:12.924Z",
+  "generatedAt": "2026-12-22T13:39:49.232Z",
   "complete": true,
   "regions": [],
-  "pediatric": 14119
+  "pediatric": 14117
 }
